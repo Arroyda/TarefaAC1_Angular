@@ -1,0 +1,8 @@
+<div>
+    <img src="banner.jpg" alt="Banner" style="display: block; margin: 0 auto;" *ngIf="mostrarImagem">
+    <div>
+        <button (click)="toggleImagem()" class="btn btn-primary">
+            {{ mostrarImagem ? 'Esconder Imagem' : 'Mostrar Imagem' }}
+        </button>
+    </div>
+</div>

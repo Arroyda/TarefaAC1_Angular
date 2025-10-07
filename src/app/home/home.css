@@ -1,0 +1,13 @@
+img {
+    display: block;      /* remove inline behavior */
+    margin: 0 auto;      /* margem automática nas laterais */
+}
+
+button {
+    display: block;      /* remove inline behavior */
+    margin: 0 auto;      /* margem automática nas laterais */
+}
+
+div {
+    padding-top: 10px;
+}
